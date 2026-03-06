@@ -1,0 +1,37 @@
+- !<NativePackageDescriptor/3df853f0-90e4-4ccc-ba7d-968a51a571c1>
+  PackagePath: ""
+  StudioVersion:
+    major: 5
+    minor: 18
+    patch: 0
+    build: 26021107
+    type: Unset
+    buildFlavor: ""
+    timestamp: 0
+    commit: ""
+  Description: The 2D Head Art asset provides a base for creating Face Lenses that attach 2D art to your head. The template contains example assets that can be toggled to try out different looks. Learn more in the 2D Objects Template guide
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  UpdateCheckpoint: 87
+  ExportUid: 8096fc90-bc15-4c5c-84f1-d008af1e1b66
+  ComponentUid: 99d4f1d3-b5d6-40fd-86b8-db8084fdd139
+  PackagePolicy: CanBeUnpackedTransparent
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  Instantiable: !<reference> 00000000-0000-0000-0000-000000000000
+  AssetLibraryDependencyStructure: !<AssetLibraryDependencyStructure>
+    Name: ""
+    AssetId: ""
+    Hash: ""
+    Version:
+      major: 0
+      minor: 0
+      patch: 0
+      build: 0

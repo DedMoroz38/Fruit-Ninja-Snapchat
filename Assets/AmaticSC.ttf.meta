@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/44f390d9-6884-481d-9cd7-5d1a223e4637>
+  ImportedAssetIds:
+    Font: !<reference> f8486b40-0cce-41db-a239-06f2f3be6042
+  ImporterName: FontImporter
+  PrimaryAsset: !<reference> f8486b40-0cce-41db-a239-06f2f3be6042
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

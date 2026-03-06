@@ -1,0 +1,242 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 236
+    values:
+      - 2D Head Art.lspkg
+      - 2D Head Art.lspkg/2D Head Art__PUT_UNDER_MAIN_CAM.prefab
+      - 2D Head Art.lspkg/Materials
+      - 2D Head Art.lspkg/Materials/Occluder.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset10.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset11.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset12.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset13.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset14.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset15.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset16.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset17.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset18.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset19.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset2.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset20.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset21.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset22.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset23.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset24.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset25.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset26.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset27.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset28.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset29.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset3.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset30.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset31.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset32.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset33.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset34.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset35.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset36.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset37.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset38.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset39.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset4.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset40.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset41.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset42.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset5.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset6.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset7.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset8.mat
+      - 2D Head Art.lspkg/Materials/SpritePreset9.mat
+      - 2D Head Art.lspkg/Meshes
+      - 2D Head Art.lspkg/Meshes/Resource708.mesh
+      - 2D Head Art.lspkg/Shaders
+      - 2D Head Art.lspkg/Shaders/Occluder.ss_graph
+      - 2D Head Art.lspkg/Shaders/SpritePreset1.ss_graph
+      - 2D Head Art.lspkg/Textures
+      - 2D Head Art.lspkg/Textures/eagle_lens.png
+      - 2D Head Art.lspkg/Textures/eagle_lens_2.png
+      - 2D Head Art.lspkg/Textures/ear_bear.png
+      - 2D Head Art.lspkg/Textures/ear_fox.png
+      - 2D Head Art.lspkg/Textures/ear_kitty.png
+      - 2D Head Art.lspkg/Textures/ear_purple_long.png
+      - 2D Head Art.lspkg/Textures/ear_wolf.png
+      - 2D Head Art.lspkg/Textures/extra_antlers.png
+      - 2D Head Art.lspkg/Textures/extra_whiskers_black.png
+      - 2D Head Art.lspkg/Textures/extra_whiskers_colored.png
+      - 2D Head Art.lspkg/Textures/extra_whiskers_white.png
+      - 2D Head Art.lspkg/Textures/headband_clown.png
+      - 2D Head Art.lspkg/Textures/headband_dots.png
+      - 2D Head Art.lspkg/Textures/headband_half.png
+      - 2D Head Art.lspkg/Textures/headband_kitty.png
+      - 2D Head Art.lspkg/Textures/headband_rainbow.png
+      - 2D Head Art.lspkg/Textures/headband_worm.png
+      - 2D Head Art.lspkg/Textures/heart_lens.png
+      - 2D Head Art.lspkg/Textures/heart_sunglasses.png
+      - 2D Head Art.lspkg/Textures/kitty_lens.png
+      - 2D Head Art.lspkg/Textures/kitty_sunglasses.png
+      - 2D Head Art.lspkg/Textures/nose_clown.png
+      - 2D Head Art.lspkg/Textures/nose_deer.png
+      - 2D Head Art.lspkg/Textures/nose_dog.png
+      - 2D Head Art.lspkg/Textures/nose_heart.png
+      - 2D Head Art.lspkg/Textures/nose_pig.png
+      - 2D Head Art.lspkg/Textures/nose_simple.png
+      - 2D Head Art.lspkg/Textures/pink_lens.png
+      - 2D Head Art.lspkg/Textures/pink_sunglasses.png
+      - 2D Head Art.lspkg/Textures/round_lenses.png
+      - 2D Head Art.lspkg/Textures/round_sunglasses.png
+      - 2D Head Art.lspkg/Textures/star_lens.png
+      - 2D Head Art.lspkg/Textures/star_sunglasses.png
+      - 2D Head Art.lspkg/package.native
+      - AmaticSC.ttf
+      - Base.png
+      - Bucket Hat.lspkg
+      - Bucket Hat.lspkg/Bucket-Hat__PUT_UNDER_MAIN_CAM.prefab
+      - Bucket Hat.lspkg/Materials
+      - Bucket Hat.lspkg/Materials/Black Panama.mat
+      - Bucket Hat.lspkg/Materials/Hat Shadow.mat
+      - Bucket Hat.lspkg/Materials/Occluder.mat
+      - Bucket Hat.lspkg/Materials/Pim Mat.mat
+      - Bucket Hat.lspkg/Materials/Stitch.mat
+      - Bucket Hat.lspkg/Meshes
+      - Bucket Hat.lspkg/Meshes/Black_hat
+      - Bucket Hat.lspkg/Meshes/Black_hat/Meshes
+      - Bucket Hat.lspkg/Meshes/Black_hat/Meshes/B_hat.mesh
+      - Bucket Hat.lspkg/Meshes/Black_hat/Meshes/hat_shadow.mesh
+      - Bucket Hat.lspkg/Meshes/Black_hat/Meshes/pim.mesh
+      - Bucket Hat.lspkg/Meshes/Black_hat/Meshes/stich.mesh
+      - Bucket Hat.lspkg/Meshes/Occ
+      - Bucket Hat.lspkg/Meshes/Occ/Meshes
+      - Bucket Hat.lspkg/Meshes/Occ/Meshes/Occ.mesh
+      - Bucket Hat.lspkg/Shaders
+      - Bucket Hat.lspkg/Shaders/Black Panama.ss_graph
+      - Bucket Hat.lspkg/Shaders/Occluder.ss_graph
+      - Bucket Hat.lspkg/Textures
+      - Bucket Hat.lspkg/Textures/B_hat_NM.jpg
+      - Bucket Hat.lspkg/Textures/Gradient_dushki.jpg
+      - Bucket Hat.lspkg/Textures/MaterialParams.png
+      - Bucket Hat.lspkg/Textures/Panama_nm0.jpg
+      - Bucket Hat.lspkg/Textures/alpha.jpg
+      - Bucket Hat.lspkg/Textures/rim.jpg
+      - Bucket Hat.lspkg/Textures/stitchAlpha.jpg
+      - Bucket Hat.lspkg/package.native
+      - Echopark.hdr
+      - Face Paint.lspkg
+      - Face Paint.lspkg/Face Paint__PUT_UNDER_MAIN_CAM.prefab
+      - Face Paint.lspkg/Materials
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset10.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset11.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset12.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset13.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset14.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset15.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset16.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset17.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset18.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset19.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset2.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset20.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset21.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset22.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset3.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset4.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset5.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset6.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset7.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset8.mat
+      - Face Paint.lspkg/Materials/FaceMaskGraphPreset9.mat
+      - Face Paint.lspkg/Shaders
+      - Face Paint.lspkg/Shaders/FaceMaskGraphPreset.ss_graph
+      - Face Paint.lspkg/Textures
+      - Face Paint.lspkg/Textures/Bird
+      - Face Paint.lspkg/Textures/Bird/bird.png
+      - Face Paint.lspkg/Textures/Bird/bird_cheeks.png
+      - Face Paint.lspkg/Textures/Bird/bird_lips_1.png
+      - Face Paint.lspkg/Textures/Bird/bird_lips_2.png
+      - Face Paint.lspkg/Textures/Dripping
+      - Face Paint.lspkg/Textures/Dripping/dripping.png
+      - Face Paint.lspkg/Textures/Dripping/dripping_cheeks.png
+      - Face Paint.lspkg/Textures/Dripping/dripping_lips.png
+      - Face Paint.lspkg/Textures/Face Substitution Points
+      - Face Paint.lspkg/Textures/Face Substitution Points/Eye.png
+      - Face Paint.lspkg/Textures/Face Substitution Points/Full.png
+      - Face Paint.lspkg/Textures/Face Substitution Points/Lips.png
+      - Face Paint.lspkg/Textures/Flower
+      - Face Paint.lspkg/Textures/Flower/flower_cheeks.png
+      - Face Paint.lspkg/Textures/Flower/flower_lips.png
+      - Face Paint.lspkg/Textures/Flower/flowers.png
+      - Face Paint.lspkg/Textures/Koi
+      - Face Paint.lspkg/Textures/Koi/koi.png
+      - Face Paint.lspkg/Textures/Koi/koi_cheeks.png
+      - Face Paint.lspkg/Textures/Koi/koi_lips.png
+      - Face Paint.lspkg/Textures/Opacity
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity1.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity10.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity11.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity12.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity13.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity14.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity15.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity16.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity17.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity18.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity19.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity2.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity20.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity3.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity4.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity5.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity6.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity7.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity8.jpg
+      - Face Paint.lspkg/Textures/Opacity/Face Mask Opacity9.jpg
+      - Face Paint.lspkg/Textures/Paint
+      - Face Paint.lspkg/Textures/Paint/paint.png
+      - Face Paint.lspkg/Textures/Paint/paint_lips.png
+      - Face Paint.lspkg/Textures/Swan
+      - Face Paint.lspkg/Textures/Swan/swan.png
+      - Face Paint.lspkg/Textures/Swan/swan_cheeks.png
+      - Face Paint.lspkg/Textures/Swan/swan_eye_color.png
+      - Face Paint.lspkg/Textures/Swan/swan_lips.png
+      - Face Paint.lspkg/package.native
+      - Faceless ML Nose.lsc
+      - FruitPrefab.prefab
+      - FruitSpawner2D.js.js
+      - HalfFruitPrefab.prefab
+      - Head Mesh.facemesh
+      - Head.mesh
+      - Image 10.mat
+      - Image 11.mat
+      - Image 12.mat
+      - Image 2.mat
+      - Image 3.mat
+      - Image 4.mat
+      - Image 5.mat
+      - Image 6.mat
+      - Image 7.mat
+      - Image 8.mat
+      - Image 9.mat
+      - Image.mat
+      - Image.png
+      - MaterialParams.png
+      - Normal.png
+      - NoseCursor2D.js.js
+      - Occluder.mat
+      - PBR.mat
+      - ShurikenSpin2D.js
+      - apple_full.png
+      - apple_left.png
+      - apple_right.png
+      - cross.png
+      - flat.ss_graph
+      - go3v2.ttf
+      - occluder.ss_graph
+      - pbr.ss_graph
+      - shuriken.png
+      - watermelon_full.png
+      - watermelon_left.png
+      - watermelon_right.png
+  options: 4

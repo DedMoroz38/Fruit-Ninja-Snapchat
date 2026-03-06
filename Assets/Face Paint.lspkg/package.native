@@ -1,0 +1,40 @@
+- !<NativePackageDescriptor/57b3a6f4-0e9d-4374-aeac-fb2dc2fe93ac>
+  PackagePath: ""
+  StudioVersion:
+    major: 5
+    minor: 18
+    patch: 0
+    build: 26021107
+    type: Unset
+    buildFlavor: ""
+    timestamp: 0
+    commit: ""
+  Description: |-
+    The Face Paint Package lets you create a Face Lens that maps a 2D texture to your face. The texture appears to be painted on your skin and reshapes with facial movements. This template is great for creating full face masks or to apply realistic makeup effects. Additionally, the guide includes a Photoshop template for guided painting on the face. 
+    
+    https://developers.snap.com/lens-studio/features/ar-tracking/face/face-templates/face-paint
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  UpdateCheckpoint: 87
+  ExportUid: 44fefe75-ac1b-4e86-b0bd-550d1d40bdd8
+  ComponentUid: 0178971f-fe2c-4b50-b4bd-3267363f280d
+  PackagePolicy: CanBeUnpackedTransparent
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  Instantiable: !<reference> 00000000-0000-0000-0000-000000000000
+  AssetLibraryDependencyStructure: !<AssetLibraryDependencyStructure>
+    Name: ""
+    AssetId: ""
+    Hash: ""
+    Version:
+      major: 0
+      minor: 0
+      patch: 0
+      build: 0

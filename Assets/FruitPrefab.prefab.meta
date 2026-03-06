@@ -1,0 +1,89 @@
+- !<AssetImportMetadata/8ec53c65-cbf3-463d-a8a9-f3f950eedd0d>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> d1cecc2a-12e9-40df-8fcf-2a25251d13de
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> d1cecc2a-12e9-40df-8fcf-2a25251d13de
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> d459fb6a-f585-4e36-98d0-d4edc82d4652
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScreenTransform/49cb04df-969d-447b-455b-fbecad3681af>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: true
+    fixedHeight: true
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+  Offset:
+    left: -2.000000
+    bottom: -2.000000
+    right: 2.000000
+    top: 2.000000
+- !<Image/53fdc9f9-d831-4def-703f-3f224f4e44e9>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 76add2b2-6271-431b-a663-a1cf4c139f23
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/5c695b21-e8de-4a90-4d5e-2897c128e0f1>
+  PrefabRemaps:
+    []
+  Name: FruitPrefab
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 49cb04df-969d-447b-455b-fbecad3681af
+    - !<own> 53fdc9f9-d831-4def-703f-3f224f4e44e9
+- !<ObjectPrefabAssetData/d459fb6a-f585-4e36-98d0-d4edc82d4652>
+  Prototype: !<ObjectOwner/248c1b48-9cf8-4a04-bec8-35ee9cfa9cce>
+    PackagePath: ""
+    objects:
+      - !<own> 5c695b21-e8de-4a90-4d5e-2897c128e0f1

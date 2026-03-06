@@ -1,0 +1,160 @@
+- !<AssetImportMetadata/13788565-6809-42c5-b824-e17b7019a4a1>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> c1e0936d-683c-4dc9-af3f-91cf6cf400d2
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> c1e0936d-683c-4dc9-af3f-91cf6cf400d2
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 3efd3032-469c-4c39-9bde-d094984d45d8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/3efd3032-469c-4c39-9bde-d094984d45d8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: d022a22b-8748-46b8-8192-d3a5cdeebd6f
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    allFruitTextures: false
+    avoidCenterMaxX: false
+    avoidCenterMinX: false
+    comboShowTime: false
+    comboText: false
+    comboWindow: false
+    cutRadius: false
+    debugCuts: false
+    debugLives: false
+    debugMisses: false
+    debugPrintEverySec: false
+    debugPrints: false
+    debugSpawns: false
+    debugStartGate: false
+    debugThrottle: false
+    enableSideLaunch: false
+    fruitPrefab: false
+    gravity: false
+    halfFruitPrefab: false
+    halfKickX: false
+    halfKickY: false
+    halfMaxAge: false
+    headBinding: false
+    initialVy: false
+    landmarkIndex: false
+    life1: false
+    life2: false
+    life3: false
+    livesUIRoot: false
+    loseLifeOnTimeout: false
+    maxAge: false
+    maxLives: false
+    maxSpawnX: false
+    maxVx: false
+    minSpawnX: false
+    minVx: false
+    noseSmooth: false
+    scoreText: false
+    scoreUIRoot: false
+    shurikenHitScale: false
+    shurikenRadiusFallback: false
+    shurikenTransform: false
+    sideLaunchChance: false
+    sideMaxVx: false
+    sideMaxVy: false
+    sideMaxY: false
+    sideMinVx: false
+    sideMinVy: false
+    sideMinY: false
+    sideStartOffset: false
+    spawnInterval: false
+    spawnRegionObject: false
+    spawnY: false
+    startAppleHitScale: false
+    startAppleTransform: false
+    startSwipeMinDist: false
+    startUI: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - fruitPrefab: !<reference.ObjectPrefab> d1cecc2a-12e9-40df-8fcf-2a25251d13de
+      halfFruitPrefab: !<reference.ObjectPrefab> 88962ac8-a807-49b4-bf1b-8c9c3ab01400
+      spawnRegionObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      allFruitTextures: !<reference.Texture[]>
+        - !<reference> 36ae8272-f4ad-4351-91f0-e82c9987b85b
+        - !<reference> 5317d013-98fa-4adb-b915-32e4962f42aa
+        - !<reference> 36892e5a-5f5b-4f96-9380-a3b0e1b4cd1d
+        - !<reference> 316236d4-4bd1-4306-8519-cd207260d30b
+        - !<reference> 6eb9d1f1-30c0-46ec-b051-41bbea772ec4
+        - !<reference> bb1fd70f-6a35-4c56-a852-e8d2103c52f7
+      scoreText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      comboText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      scoreUIRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      livesUIRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      startUI: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      startAppleTransform: !<reference.ScreenTransform> 00000000-0000-0000-0000-000000000000
+      startSwipeMinDist: 0.060000
+      startAppleHitScale: 0.550000
+      maxLives: 3
+      life1: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      life2: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      life3: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      loseLifeOnTimeout: true
+      headBinding: !<reference.Head> 00000000-0000-0000-0000-000000000000
+      landmarkIndex: 30
+      noseSmooth: 0.200000
+      cutRadius: 0.080000
+      shurikenTransform: !<reference.ScreenTransform> 00000000-0000-0000-0000-000000000000
+      shurikenHitScale: 0.550000
+      shurikenRadiusFallback: 0.030000
+      spawnInterval: 0.800000
+      minSpawnX: 0.150000
+      maxSpawnX: 0.850000
+      spawnY: 0.950000
+      avoidCenterMinX: 0.400000
+      avoidCenterMaxX: 0.600000
+      enableSideLaunch: true
+      sideLaunchChance: 0.400000
+      sideMinY: 0.300000
+      sideMaxY: 0.600000
+      sideStartOffset: 0.100000
+      sideMinVx: 0.550000
+      sideMaxVx: 1.050000
+      sideMinVy: -0.900000
+      sideMaxVy: -0.400000
+      minVx: -0.350000
+      maxVx: 0.350000
+      initialVy: -2.400000
+      gravity: 3.400000
+      maxAge: !<float> 5.000000
+      halfKickX: 0.550000
+      halfKickY: -0.550000
+      halfMaxAge: 2.200000
+      comboWindow: 0.700000
+      comboShowTime: 0.600000
+      debugPrints: false
+      debugThrottle: true
+      debugPrintEverySec: 0.250000
+      debugStartGate: false
+      debugCuts: false
+      debugSpawns: false
+      debugMisses: false
+      debugLives: false
+  ScriptTypes:
+    -
+      {}
