@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 236
+    size: 239
     values:
       - 2D Head Art.lspkg
       - 2D Head Art.lspkg/2D Head Art__PUT_UNDER_MAIN_CAM.prefab
@@ -211,6 +211,7 @@ CollapsedEntities:
       - Image 10.mat
       - Image 11.mat
       - Image 12.mat
+      - Image 13.mat
       - Image 2.mat
       - Image 3.mat
       - Image 4.mat
@@ -227,6 +228,7 @@ CollapsedEntities:
       - Occluder.mat
       - PBR.mat
       - ShurikenSpin2D.js
+      - StartSwipeHint.js
       - apple_full.png
       - apple_left.png
       - apple_right.png
@@ -239,4 +241,5 @@ CollapsedEntities:
       - watermelon_full.png
       - watermelon_left.png
       - watermelon_right.png
+      - white-dot.png
   options: 4

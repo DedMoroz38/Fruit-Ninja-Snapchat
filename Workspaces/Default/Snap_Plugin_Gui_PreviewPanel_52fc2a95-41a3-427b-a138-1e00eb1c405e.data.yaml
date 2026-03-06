@@ -1,19 +1,19 @@
 data:
   cameraToMultimedia:
-    - Front: PreviewResources.bundle/Video/Object Tracking/Skeletal.mp4
+    - Front: PreviewResources.bundle/Video/Idle/Idle Person 1.mp4
     - Back: PreviewResources.bundle/Video/World/Beach.mp4
   cameraType: Perspective
   colorSpace: Default
   deviceName: No Simulation
   devicePose:
-    eulerRotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    eulerRotation: {x: 0.000000, y: 0.000000, z: 0.000000}
     translation: {x: 0.000000, y: 0.000000, z: 0.000000}
   deviceTypeOverride: Unknown
   fullscreenSpectaclesSimulation: true
   inputSourceData:
-    type: Webcam
+    type: Multimedia
     input:
-      source: FaceTime HD Camera
+      source: PreviewResources.bundle/Video/Idle/Idle Person 1.mp4
       upscale: 1280
     cameraView: Front
   interactiveAspect: 1.000000

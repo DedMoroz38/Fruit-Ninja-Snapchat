@@ -1,0 +1,67 @@
+- !<AssetImportMetadata/b60558ea-3dff-4d46-9e94-fffe76580dac>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 56f1aa61-2b65-4c00-b77c-7d4bbcdacf43
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 56f1aa61-2b65-4c00-b77c-7d4bbcdacf43
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> ce177fae-1a37-406f-96a4-2e116bc0463b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/ce177fae-1a37-406f-96a4-2e116bc0463b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 2c858cac-cdba-42a9-a7d3-bdbe55128386
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cycleDuration: false
+    debug: false
+    diagonalDirX: false
+    diagonalDirY: false
+    headAlpha: false
+    pathExtraRadius: false
+    pauseDuration: false
+    startAppleTransform: false
+    startUI: false
+    swipeHead: false
+    trailAlpha: false
+    trailDots: false
+    trailStep: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - startUI: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      startAppleTransform: !<reference.ScreenTransform> 00000000-0000-0000-0000-000000000000
+      swipeHead: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      trailDots: !<reference.SceneObject[]>
+        []
+      cycleDuration: 0.850000
+      pauseDuration: 0.350000
+      pathExtraRadius: 0.350000
+      diagonalDirX: !<float> 1.000000
+      diagonalDirY: !<float> 1.000000
+      headAlpha: !<float> 1.000000
+      trailAlpha: 0.650000
+      trailStep: 0.085000
+      debug: false
+  ScriptTypes:
+    -
+      {}

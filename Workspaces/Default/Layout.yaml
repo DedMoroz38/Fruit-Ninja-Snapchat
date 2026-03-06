@@ -19,13 +19,12 @@ dock:
         type: splitter
         orientation: vertical
       - items:
+          - persistentName: Snap.Plugin.Gui.InspectorPanel
+            Uuid: ee424a3d-cba9-4c05-a5cd-09d1841e072a
           - persistentName: Snap.Plugin.Gui.LoggerPanel
             Uuid: 81de965d-0c94-4d28-82cf-901740003a1f
-        type: section
-        current: 0
-      - items:
-          - persistentName: Snap.Plugin.Gui.InspectorPanel
-            Uuid: 780d9164-e681-4de1-b586-5213ed5523b9
+          - persistentName: Snap.Plugin.Gui.ScriptEditor
+            Uuid: d9dd4bc2-033b-4cf7-bacc-37a71de932dd
         type: section
         current: 0
       - items:
@@ -34,9 +33,8 @@ dock:
         type: section
         current: 0
     sizes:
-      - 234
-      - 567
-      - 109
-      - 425
+      - 232
+      - 685
+      - 421
     type: splitter
     orientation: horizontal
